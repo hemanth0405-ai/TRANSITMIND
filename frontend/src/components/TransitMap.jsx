@@ -8,7 +8,6 @@ import {
 } from 'react-leaflet'
 
 import 'leaflet/dist/leaflet.css'
-import { vehicles } from '../data/vehicles'
 
 function TransitMap({ vehicles }) {
 
